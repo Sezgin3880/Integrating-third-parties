@@ -3,7 +3,7 @@ from unittest.mock import patch, MagicMock
 from io import StringIO
 
 from hotels.models import City, Hotel
-from hotels.imports import import_cities_from_url, import_hotels_from_url
+from hotels.imports.csv_import import import_cities_from_url, import_hotels_from_url
 
 @pytest.mark.django_db
 def test_import_cities_from_url():
